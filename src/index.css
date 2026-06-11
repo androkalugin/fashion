@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-radius: 0 !important;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F6F4EF;
+    color: #1A1A1A;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: #1A1A1A;
+    color: #F6F4EF;
+  }
+}
+
+@layer components {
+  .label-caps {
+    @apply text-xs font-medium tracking-widest uppercase text-stone-500;
+  }
+
+  .btn-primary {
+    @apply bg-graphite text-cream text-xs font-medium tracking-widest uppercase px-8 py-4 border border-graphite transition-all duration-200 hover:bg-cream hover:text-graphite cursor-pointer;
+  }
+
+  .btn-outline {
+    @apply bg-transparent text-graphite text-xs font-medium tracking-widest uppercase px-8 py-4 border border-graphite transition-all duration-200 hover:bg-graphite hover:text-cream cursor-pointer;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-cream text-xs font-medium tracking-widest uppercase px-6 py-3 border border-accent transition-all duration-200 hover:bg-graphite hover:border-graphite cursor-pointer;
+  }
+
+  .input-field {
+    @apply w-full bg-transparent border-b border-stone-300 py-3 px-0 text-sm text-graphite placeholder-stone-400 focus:outline-none focus:border-graphite transition-colors duration-200;
+  }
+
+  .input-field.error {
+    @apply border-b-2 border-red-400;
+  }
+
+  .hairline {
+    @apply border border-stone-200;
+  }
+
+  .section-pad {
+    @apply py-24 px-6 md:px-12 lg:px-20;
+  }
+}
