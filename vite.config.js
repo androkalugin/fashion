@@ -1,9 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { fileURLToPath } from 'url'
 import { resolve } from 'path'
 import { copyFileSync } from 'fs'
 
-// Copies index.html → 404.html after build so GitHub Pages SPA routing works
+const __dirname = fileURLToPath(new URL('.', import.meta.url))
+
 const copy404Plugin = {
   name: 'copy-404',
   closeBundle() {
